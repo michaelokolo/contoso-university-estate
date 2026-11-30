@@ -1,0 +1,12 @@
+/Users/mac/Documents/Projects/contoso-university-estate/integrations/portal-worker/src/PortalWorker.Mapping/bin/Debug/net10.0/PortalWorker.Mapping.deps.json
+/Users/mac/Documents/Projects/contoso-university-estate/integrations/portal-worker/src/PortalWorker.Mapping/bin/Debug/net10.0/PortalWorker.Mapping.dll
+/Users/mac/Documents/Projects/contoso-university-estate/integrations/portal-worker/src/PortalWorker.Mapping/bin/Debug/net10.0/PortalWorker.Mapping.pdb
+/Users/mac/Documents/Projects/contoso-university-estate/integrations/portal-worker/src/PortalWorker.Mapping/obj/Debug/net10.0/PortalWorker.Mapping.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Documents/Projects/contoso-university-estate/integrations/portal-worker/src/PortalWorker.Mapping/obj/Debug/net10.0/PortalWorker.Mapping.AssemblyInfoInputs.cache
+/Users/mac/Documents/Projects/contoso-university-estate/integrations/portal-worker/src/PortalWorker.Mapping/obj/Debug/net10.0/PortalWorker.Mapping.AssemblyInfo.cs
+/Users/mac/Documents/Projects/contoso-university-estate/integrations/portal-worker/src/PortalWorker.Mapping/obj/Debug/net10.0/PortalWorker.Mapping.csproj.CoreCompileInputs.cache
+/Users/mac/Documents/Projects/contoso-university-estate/integrations/portal-worker/src/PortalWorker.Mapping/obj/Debug/net10.0/PortalWorker.Mapping.sourcelink.json
+/Users/mac/Documents/Projects/contoso-university-estate/integrations/portal-worker/src/PortalWorker.Mapping/obj/Debug/net10.0/PortalWorker.Mapping.dll
+/Users/mac/Documents/Projects/contoso-university-estate/integrations/portal-worker/src/PortalWorker.Mapping/obj/Debug/net10.0/refint/PortalWorker.Mapping.dll
+/Users/mac/Documents/Projects/contoso-university-estate/integrations/portal-worker/src/PortalWorker.Mapping/obj/Debug/net10.0/PortalWorker.Mapping.pdb
+/Users/mac/Documents/Projects/contoso-university-estate/integrations/portal-worker/src/PortalWorker.Mapping/obj/Debug/net10.0/ref/PortalWorker.Mapping.dll

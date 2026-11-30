@@ -1,5 +1,9 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/PortalWorker.Mapping/PortalWorker.Mapping.csproj" />
     <Project Path="src/PortalWorker/PortalWorker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PortalWorker.Mapping.Tests/PortalWorker.Mapping.Tests.csproj" />
   </Folder>
 </Solution>
